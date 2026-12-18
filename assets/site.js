@@ -66,7 +66,7 @@
     const anchor = [...document.querySelectorAll('section,article,li')].filter(el => el.offsetWidth && el.getBoundingClientRect().top <= 112).at(-1);
     const oldTop = anchor?.getBoundingClientRect().top;
     root.lang = text('zh-CN','en');
-    save('lang',root.lang);
+    save('language',root.lang);
     localize();
     if (anchor && scrollY > 120) scrollBy({top:anchor.getBoundingClientRect().top-oldTop,behavior:'instant'});
   });
@@ -175,6 +175,10 @@
       event.preventDefault();
       const image = figure.querySelector('img').cloneNode();
       image.loading = 'eager';
+      image.src = figure.href;
+      image.addEventListener('error', () => {
+        image.src = figure.querySelector('img').src;
+      }, { once:true });
       openDialog(title,image);
     });
     paper.querySelector('.cite').addEventListener('click',() => {

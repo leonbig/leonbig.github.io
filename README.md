@@ -1,7 +1,7 @@
 # Yanji He · 何言基
 
 Personal academic homepage for [Yanji He](https://leonbig.github.io/), on GitHub Pages.
-The page opens in Chinese. The EN button switches to English, and the browser remembers that preference. All scripts, fonts and images are served locally. The site has no build step, analytics or external API dependency.
+The page opens in English. The 中文 button switches to Chinese, and the browser remembers that preference. All scripts, fonts and images are served locally. The site has no build step, analytics or external API dependency.
 
 ## Updating the site
 

@@ -1,18 +1,19 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>何言基 · Yanji He</title>
-  <meta name="description" content="何言基（Yanji He），香港科技大学（广州）数据科学与分析学域博士生，美团 LongCat 算法实习生。研究智能体的递归自我改进、长程任务与可信大模型评测。">
+  <title>Yanji He · 何言基</title>
+  <meta name="description" content="Yanji He (何言基), PhD student at HKUST (Guangzhou) and research intern at Meituan LongCat. Research on recursive self-improvement, long-horizon agents and reliable evaluation of language models.">
   <meta name="author" content="Yanji He">
   <link rel="canonical" href="https://leonbig.github.io/">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="何言基 · Yanji He">
-  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Yanji He · 何言基">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://leonbig.github.io/">
-  <meta property="og:description" content="香港科技大学（广州）博士生，研究智能体的递归自我改进、长程任务与可信大模型评测。">
-  <meta property="og:image" content="https://leonbig.github.io/assets/yanji-he.jpg">
+  <meta property="og:description" content="PhD student at HKUST (Guangzhou). I study how AI agents learn from their own work and how to evaluate their decisions.">
+  <meta property="og:image" content="https://leonbig.github.io/assets/yanji-he.jpg?v=2">
+  <meta property="og:image:alt" content="Yanji He beside his research poster">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,12 +35,12 @@
     const root = document.documentElement;
     try {
       if (localStorage.getItem('yh-theme') === 'dark') root.dataset.theme = 'dark';
-      if (localStorage.getItem('yh-lang') === 'en') root.lang = 'en';
+      if (localStorage.getItem('yh-language') === 'zh-CN') root.lang = 'zh-CN';
     } catch {}
     root.classList.add('js');
   </script>
-  <link rel="stylesheet" href="assets/site.css">
-  <script defer src="assets/site.js"></script>
+  <link rel="stylesheet" href="assets/site.css?v=2">
+  <script defer src="assets/site.js?v=2"></script>
   <script defer src="assets/ocean.js"></script>
 </head>
 <body>
@@ -83,7 +84,7 @@
     <section id="about" class="profile" aria-labelledby="profile-name">
       <aside>
         <div class="portrait-frame">
-          <img src="assets/yanji-he.jpg" width="1280" height="1920" fetchpriority="high" alt="Yanji He · 何言基">
+          <img src="assets/yanji-he.jpg?v=2" width="944" height="944" fetchpriority="high" alt="Yanji He · 何言基">
           <nav class="portrait-dock" aria-label="Contact">
             <a href="mailto:yhe720@connect.hkust-gz.edu.cn" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="#mail"/></svg></a>
             <a href="https://github.com/leonbig" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class="solid"><use href="#resource-code"/></svg></a>
@@ -97,12 +98,12 @@
       </aside>
       <div class="biography">
         <div class="profile-names">
-          <h1 id="profile-name"><span lang="zh-CN">何言基</span> <span lang="en">Yanji He</span></h1>
+          <h1 id="profile-name"><span lang="en">Yanji He</span> <span lang="zh-CN">何言基</span></h1>
           <button class="interactive icon-button" id="copy-bio" type="button" aria-label="Copy short bio"><svg aria-hidden="true"><use href="#copy"/></svg></button>
         </div>
         <div class="en" lang="en">
           <p>I'm a PhD student in <a href="https://dsa.hkust-gz.edu.cn/">Data Science and Analytics</a> at <a href="https://www.hkust-gz.edu.cn/">HKUST (Guangzhou)</a>, advised by <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/WANG-Wei/weiwcs">Prof. Wei Wang</a>. I'm also a research intern with the <a href="https://longcat.ai/">LongCat</a> team at Meituan.</p>
-          <p>I study <strong>how AI agents learn from their own work</strong>. In <a href="#reach">Training Beyond Reach</a>, an agent learns to repair circuits, then designs better ones that set the targets for its next round of training.</p>
+          <p>I study <strong>recursive self-improvement</strong> in AI agents. In <a href="#reach">Training Beyond Reach</a>, an agent learns from its own circuit repairs, then designs better circuits that set the targets for its next round of training.</p>
           <p>I also study how agents <a href="#interlock">follow through on long, multi-step tasks</a> and when we can <a href="#hidden">trust a language model's judgment</a>.</p>
         </div>
         <div class="zh" lang="zh-CN">
@@ -146,7 +147,7 @@
       <div id="publications">
         <article id="reach" data-tags="agents science" data-book="International Conference on Learning Representations" data-year="2027">
           <a class="zoom-figure" href="assets/figures/reach.png" aria-label="Enlarge figure · Training Beyond Reach">
-            <img src="assets/figures/reach.png" loading="lazy" alt="The recursive training loop, from verified circuits to new performance targets.">
+            <img src="assets/figures/reach.webp" loading="lazy" alt="The recursive training loop, from verified circuits to new performance targets.">
             <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
           </a>
           <div class="paper">
@@ -163,7 +164,7 @@
 
         <article id="interlock" data-tags="agents" data-book="International Conference on Learning Representations" data-year="2027">
           <a class="zoom-figure" href="assets/figures/interlock.png" aria-label="Enlarge figure · Interlock">
-            <img src="assets/figures/interlock.png" loading="lazy" alt="Interlock maps decisions and dependencies across files, then checks the completed work.">
+            <img src="assets/figures/interlock.webp" loading="lazy" alt="Interlock maps decisions and dependencies across files, then checks the completed work.">
             <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
           </a>
           <div class="paper">
@@ -180,7 +181,7 @@
 
         <article id="hidden" data-tags="trust" data-book="AAAI Conference on Artificial Intelligence" data-year="2027">
           <a class="zoom-figure" href="assets/figures/hidden.png" aria-label="Enlarge figure · Hidden Confidence">
-            <img src="assets/figures/hidden.png" loading="lazy" alt="Hidden Confidence selects a scoring model and decides which judgments to defer.">
+            <img src="assets/figures/hidden.webp" loading="lazy" alt="Hidden Confidence selects a scoring model and decides which judgments to defer.">
             <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
           </a>
           <div class="paper">
@@ -198,7 +199,7 @@
 
         <article id="docfollow" data-tags="trust" data-book="Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing" data-year="2026">
           <a class="zoom-figure" href="assets/figures/docfollow.png" aria-label="Enlarge figure · DocFollow">
-            <img src="assets/figures/docfollow.png" loading="lazy" alt="DocFollow combines topic changes with four levels of rewriting constraints.">
+            <img src="assets/figures/docfollow.webp" loading="lazy" alt="DocFollow combines topic changes with four levels of rewriting constraints.">
             <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
           </a>
           <div class="paper">
@@ -216,7 +217,7 @@
 
         <article id="idea" data-tags="trust" data-book="Findings of the Association for Computational Linguistics: ACL 2026" data-year="2026">
           <a class="zoom-figure" href="assets/figures/idea.png" aria-label="Enlarge figure · IDEA">
-            <img src="assets/figures/idea.png" loading="lazy" alt="An example of inspecting and editing the factors behind a decision in IDEA.">
+            <img src="assets/figures/idea.webp" loading="lazy" alt="An example of inspecting and editing the factors behind a decision in IDEA.">
             <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
           </a>
           <div class="paper">
